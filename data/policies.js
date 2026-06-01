@@ -412,7 +412,7 @@ window.BOLOUP_POLICY_DATA = {
             ["Reach 240 minutes live time", "20,000 diamonds"],
             ["Reach 480 minutes live time", "30,000 diamonds"],
             ["Reach 840 minutes live time", "50,000 diamonds"],
-            ["Reach 15,000 lucky gift or reach 150 gifting users", "50,000 diamonds"],
+            ["Reach 15,000 lucky gift or reach 400 gifting users", "50,000 diamonds"],
             ["Reach 50,000 lucky gift", "50,000 diamonds"]
           ]
         }
