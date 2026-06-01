@@ -6,7 +6,9 @@ window.BOLOUP_POLICY_DATA = {
     { code: "ar", label: "العربية", dir: "rtl" },
     { code: "ne", label: "नेपाली", dir: "ltr" },
     { code: "hi", label: "हिन्दी", dir: "ltr" },
-    { code: "es", label: "Español", dir: "ltr" }
+    { code: "es", label: "Español", dir: "ltr" },
+    { code: "ru", label: "Русский", dir: "ltr" },
+    { code: "fr", label: "Français", dir: "ltr" }
   ],
   categories: [
     {
